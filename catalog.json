@@ -2,7 +2,7 @@
   "name": "LightUnto",
   "license": "CC0-1.0",
   "description": "Metadata only. This file does not include resource texts.",
-  "generatedAt": "2026-11-24T06:17:32.936Z",
+  "generatedAt": "2026-12-11T01:14:16.095Z",
   "items": [
     {
       "id": "kjv",
@@ -13,7 +13,7 @@
       "licenseNotes": "eBible.org marks this 1769 King James text public domain. A royal letters patent still restricts printing and importing this translation in the United Kingdom; that privilege does not apply to reading it elsewhere.",
       "sourceUrl": "https://ebible.org/Scriptures/eng-kjv_usfm.zip",
       "proofUrl": "https://ebible.org/find/details.php?id=eng-kjv",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-28",
       "publisher": "eBible.org"
     },
     {
@@ -25,7 +25,7 @@
       "licenseNotes": "eBible.org marks the 1901 American Standard Version public domain.",
       "sourceUrl": "https://ebible.org/Scriptures/eng-asv_usfm.zip",
       "proofUrl": "https://ebible.org/find/details.php?id=eng-asv",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "eBible.org"
     },
     {
@@ -34,10 +34,10 @@
       "short": "WEB",
       "type": "bible",
       "license": "Public Domain",
-      "licenseNotes": "Public-domain text of the World English Bible, Classic edition (the divine name is rendered “Yahweh”). “World English Bible” is a trademark of eBible.org; this import does not change the wording. The USFM zip was re-downloaded on 2026-11-17 after eBible replaced the file (3,249,948 bytes). The 66-book wording matches the 2026-11-14 pin. Nine verses in Greek Esther differ, and that book is not hosted. Strong's tags in the new file are the ones used for approximate alignment.",
+      "licenseNotes": "Public-domain text of the World English Bible, Classic edition (the divine name is rendered “Yahweh”). “World English Bible” is a trademark of eBible.org; this import does not change the wording. eBible has revised 46 verses since the 2026-11-17 pin; the current file was taken rather than the archived wording. See WEB_UPSTREAM_DIFFS.md for the full list.",
       "sourceUrl": "https://ebible.org/Scriptures/eng-web_usfm.zip",
       "proofUrl": "https://ebible.org/find/details.php?id=eng-web",
-      "downloadedAt": "2026-11-17",
+      "downloadedAt": "2026-11-27",
       "publisher": "eBible.org"
     },
     {
@@ -49,7 +49,7 @@
       "licenseNotes": "eBible.org marks Young's Literal Translation (1898) public domain.",
       "sourceUrl": "https://ebible.org/Scriptures/engylt_usfm.zip",
       "proofUrl": "https://ebible.org/find/details.php?id=engylt",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "eBible.org"
     },
     {
@@ -61,7 +61,7 @@
       "licenseNotes": "eBible.org marks J. N. Darby's translation public domain.",
       "sourceUrl": "https://ebible.org/Scriptures/engDBY_usfm.zip",
       "proofUrl": "https://ebible.org/find/details.php?id=engDBY",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "eBible.org"
     },
     {
@@ -73,7 +73,7 @@
       "licenseNotes": "The publisher states that the Berean Bible texts were placed in the public domain on 30 April 2023 and that licensing is not required for any use. The USFM file is the eBible.org distribution of that text.",
       "sourceUrl": "https://ebible.org/Scriptures/engbsb_usfm.zip",
       "proofUrl": "https://berean.bible/licensing.htm",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "BSB Publishing / eBible.org"
     },
     {
@@ -85,7 +85,7 @@
       "licenseNotes": "eBible copyright page for englsv: the Literal Standard Version (© 2020 Covenant Press and the Covenant Christian Coalition) is shared under Creative Commons Attribution-ShareAlike 4.0. Redistribution keeps the copyright line and the same license. The Strong's tags in that USFM are used only for approximate alignment under the same license.",
       "sourceUrl": "https://ebible.org/Scriptures/englsv_usfm.zip",
       "proofUrl": "https://ebible.org/englsv/copyright.htm",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "Covenant Press / eBible.org"
     },
     {
@@ -97,7 +97,7 @@
       "licenseNotes": "eBible copyright page for engfbv, matching https://freebibleversion.org/: the Free Bible Version is shared under Creative Commons Attribution-ShareAlike 4.0. This is the current complete eBible file. The Strong's tags in that USFM are used only for approximate alignment under the same license.",
       "sourceUrl": "https://ebible.org/Scriptures/engfbv_usfm.zip",
       "proofUrl": "https://ebible.org/engfbv/copyright.htm",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "Free Bible Ministry / eBible.org"
     },
     {
@@ -109,7 +109,7 @@
       "licenseNotes": "https://berean.bible/terms.htm dedicates the Berean Bible and Majority Bible texts to the public domain as of 30 April 2023. The USFM file is the eBible.org Majority Standard Bible (engmsb).",
       "sourceUrl": "https://ebible.org/Scriptures/engmsb_usfm.zip",
       "proofUrl": "https://berean.bible/terms.htm",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "Berean Bible Translation Committee / eBible.org"
     },
     {
@@ -121,7 +121,7 @@
       "licenseNotes": "eBible copyright page for engBBE marks the Bible in Basic English public domain.",
       "sourceUrl": "https://ebible.org/Scriptures/engBBE_usfm.zip",
       "proofUrl": "https://ebible.org/engBBE/copyright.htm",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "eBible.org"
     },
     {
@@ -133,7 +133,7 @@
       "licenseNotes": "eBible copyright page for enggnv marks the Geneva Bible (1599) public domain.",
       "sourceUrl": "https://ebible.org/Scriptures/enggnv_usfm.zip",
       "proofUrl": "https://ebible.org/enggnv/copyright.htm",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "eBible.org"
     },
     {
@@ -145,7 +145,7 @@
       "licenseNotes": "eBible copyright page for engDRA marks the Douay-Rheims American edition (1899) public domain.",
       "sourceUrl": "https://ebible.org/Scriptures/engDRA_usfm.zip",
       "proofUrl": "https://ebible.org/engDRA/copyright.htm",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "eBible.org"
     },
     {
@@ -157,7 +157,7 @@
       "licenseNotes": "eBible copyright page for engwebster marks Noah Webster's Bible public domain.",
       "sourceUrl": "https://ebible.org/Scriptures/engwebster_usfm.zip",
       "proofUrl": "https://ebible.org/engwebster/copyright.htm",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "eBible.org"
     },
     {
@@ -169,7 +169,7 @@
       "licenseNotes": "eBible copyright page for engtnt marks William Tyndale's 1534 New Testament public domain. The archive is the New Testament only.",
       "sourceUrl": "https://ebible.org/Scriptures/engtnt_usfm.zip",
       "proofUrl": "https://ebible.org/engtnt/copyright.htm",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "eBible.org"
     },
     {
@@ -181,7 +181,7 @@
       "licenseNotes": "eBible copyright page for eng-Brenton: Sir Lancelot C. L. Brenton's English Septuagint, published 1851, public domain. Old Testament books only.",
       "sourceUrl": "https://ebible.org/Scriptures/eng-Brenton_usfm.zip",
       "proofUrl": "https://ebible.org/eng-Brenton/copyright.htm",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "eBible.org"
     },
     {
@@ -193,7 +193,7 @@
       "licenseNotes": "eBible copyright page for engjps marks the Jewish Publication Society Tanakh of 1917 public domain. The archive is the Hebrew canon (Old Testament) only.",
       "sourceUrl": "https://ebible.org/Scriptures/engjps_usfm.zip",
       "proofUrl": "https://ebible.org/engjps/copyright.htm",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-27",
       "publisher": "eBible.org"
     },
     {
@@ -397,7 +397,7 @@
       "licenseNotes": "SermonIndex silange.conf: DistributionLicense=Public Domain. About names Johann Peter Lange (1802–1884) and the English edition prepared with Philip Schaff.",
       "sourceUrl": "https://www.sermonindex.net/modules/sword/silange.zip",
       "proofUrl": "https://www.sermonindex.net/commentary/lange/",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-28",
       "publisher": "SermonIndex"
     },
     {
@@ -481,7 +481,7 @@
       "licenseNotes": "Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com. LightUnto converted the XML notes into chapter files. Book summaries are kept; the separate profile and theme articles are not included. License: https://creativecommons.org/licenses/by-sa/4.0/",
       "sourceUrl": "https://tyndaleopenresources.com/wp-content/themes/tyndale-openresources/files/tyndale_open-studynotes.zip",
       "proofUrl": "https://tyndaleopenresources.com/",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-28",
       "publisher": "Tyndale House Publishers"
     },
     {
@@ -493,7 +493,7 @@
       "licenseNotes": "The original work by unfoldingWord is available from unfoldingword.org/utn LightUnto grouped the notes by verse and renders their Markdown. The unfoldingWord trademark logo is not used. License: https://creativecommons.org/licenses/by-sa/4.0/",
       "sourceUrl": "https://git.door43.org/unfoldingWord/en_tn",
       "proofUrl": "https://git.door43.org/unfoldingWord/en_tn/src/branch/master/LICENSE.md",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-28",
       "publisher": "unfoldingWord"
     },
     {
@@ -505,7 +505,7 @@
       "licenseNotes": "Adapted from Tyndale Open Bible Dictionary. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com. LightUnto converted the articles into text. Maps, pictures, and chart artwork are not included. License: https://creativecommons.org/licenses/by-sa/4.0/",
       "sourceUrl": "https://tyndaleopenresources.com/wp-content/themes/tyndale-openresources/files/TyndaleOpenBibleDictionary.zip",
       "proofUrl": "https://tyndaleopenresources.com/",
-      "downloadedAt": "2026-11-14",
+      "downloadedAt": "2026-11-28",
       "publisher": "Tyndale House Publishers"
     },
     {
@@ -709,7 +709,7 @@
       "licenseNotes": "CrossWire nave.conf: DistributionLicense=Public Domain, zLD. Nave's Topical Bible, Orville J. Nave, 1896–1897. TextSource names CCEL; the configuration says Public Domain, and CCEL's site files were not downloaded. A verse-to-topic index derived from this module on 2026-11-23 groups cross-references. Source https://ftp.crosswire.org/ftpmirror/pub/sword/packages/rawzip/Nave.zip. Proof https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Nave.",
       "sourceUrl": "https://ftp.crosswire.org/ftpmirror/pub/sword/packages/rawzip/Nave.zip",
       "proofUrl": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Nave",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-28",
       "publisher": "CrossWire Bible Society"
     },
     {
@@ -817,7 +817,7 @@
       "licenseNotes": "SermonIndex sihpm.conf: DistributionLicense=Public Domain. Robert Hawker, Poor Man's Commentary, 1805–1822.",
       "sourceUrl": "https://www.sermonindex.net/modules/sword/sihpm.zip",
       "proofUrl": "https://www.sermonindex.net/commentary/hpm/",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-28",
       "publisher": "SermonIndex"
     },
     {
@@ -829,7 +829,7 @@
       "licenseNotes": "SermonIndex sihaydockc.conf: DistributionLicense=Public Domain and Versification=KJV. George Leo Haydock's notes. Only the 66-book slots are written. Deuterocanonical books are not served.",
       "sourceUrl": "https://www.sermonindex.net/modules/sword/sihaydockc.zip",
       "proofUrl": "https://www.sermonindex.net/commentary/haydock-c/",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-28",
       "publisher": "SermonIndex"
     },
     {
@@ -961,7 +961,7 @@
       "licenseNotes": "Project Gutenberg eBooks 17611, 17897, 18755, 19950. Each file's header says it is free to use in the United States. Proof pages: https://www.gutenberg.org/ebooks/17611 https://www.gutenberg.org/ebooks/17897 https://www.gutenberg.org/ebooks/18755 https://www.gutenberg.org/ebooks/19950. File SHA-256: #17611 c9443221a31768991db4bbe37e6ed035b278143a6728af64dc8ba0cf8e79154d; #17897 9722b299e1a91c43f989a282ebd857c92fdde442611035cba002f94b817c2be0; #18755 eeea1030b31e6c5d4b6fb7522770f108902d704cb2eee56bae1b10b1afa57b6f; #19950 4adb238f7c98be1c4c7d71275d29d479d923d2c447d16a692365c79ada81cdb5. Scripture references are linked where the book importer recognizes them. CrossWire's Summa module is not used.",
       "sourceUrl": "https://www.gutenberg.org/cache/epub/17611/pg17611.txt",
       "proofUrl": "https://www.gutenberg.org/ebooks/17611",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-23",
       "publisher": "Project Gutenberg"
     },
     {
@@ -970,7 +970,7 @@
       "short": "Josephus",
       "type": "book",
       "license": "Public Domain",
-      "licenseNotes": "Project Gutenberg eBooks 2848, 2850, 2846. Each file's header says it is free to use in the United States. Proof pages: https://www.gutenberg.org/ebooks/2848 https://www.gutenberg.org/ebooks/2850 https://www.gutenberg.org/ebooks/2846. File SHA-256: #2848 bb2e32da8ba3adc109b7694e6a8f2f11570462af2bedd55798da70b754c6e440; #2850 9a72663aefa6b22bb4398d5f878bb027c6b6de839e7cbe744a34240505fd8d20; #2846 7c4408526f781f67bf2c6a0af43e0b207d6aaeddb1051636b3cb4186d02c2894. Scripture references are linked where the book importer recognizes them. CrossWire's Summa module is not used.",
+      "licenseNotes": "Project Gutenberg eBooks 2848 (Antiquities, with preface), 2850 (Wars, with preface), 2846 (Life) and 2849 (Against Apion), all in William Whiston's translation. Each file's header says it is free to use in the United States. Proof pages: https://www.gutenberg.org/ebooks/2848 https://www.gutenberg.org/ebooks/2850 https://www.gutenberg.org/ebooks/2846 https://www.gutenberg.org/ebooks/2849. File SHA-256: #2848 bb2e32da8ba3adc109b7694e6a8f2f11570462af2bedd55798da70b754c6e440; #2850 9a72663aefa6b22bb4398d5f878bb027c6b6de839e7cbe744a34240505fd8d20; #2846 7c4408526f781f67bf2c6a0af43e0b207d6aaeddb1051636b3cb4186d02c2894; #2849 958fba24883195e2207214102555d99e4711a630d5c027c03f9718ebdfc044b2 (downloaded 2026-11-24 from the PGLAF mirror https://gutenberg.pglaf.org/2/8/4/2849/2849.txt). Whiston's three dissertations and his table of Jewish weights, measures, coins and months are by Whiston, not Josephus. They are transcribed from The Whole Genuine Works of Flavius Josephus, vol. IV (Glasgow: Blackie and Son, c. 1865), public domain in the United States, Internet Archive item wholegenuinework04jose (Boston Public Library scan), https://archive.org/details/wholegenuinework04jose; OCR text SHA-256 64f9e783475e4bab82b83d387763b185d40535146d3a66696132528b8dee9f7d, downloaded 2026-11-24; OCR corrected by hand against the page images. Scripture references are linked where the book importer recognizes them. CrossWire's Summa module is not used.",
       "sourceUrl": "https://www.gutenberg.org/cache/epub/2848/pg2848.txt",
       "proofUrl": "https://www.gutenberg.org/ebooks/2848",
       "downloadedAt": "2026-11-16",
@@ -985,7 +985,7 @@
       "licenseNotes": "Project Gutenberg eBooks 22400. Each file's header says it is free to use in the United States. Proof pages: https://www.gutenberg.org/ebooks/22400. File SHA-256: #22400 d6c998382230f50b8ab74fa4d56534e992907d045e96a015f8357bdce8f992e9. Scripture references are linked where the book importer recognizes them. CrossWire's Summa module is not used.",
       "sourceUrl": "https://www.gutenberg.org/cache/epub/22400/pg22400.txt",
       "proofUrl": "https://www.gutenberg.org/ebooks/22400",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-23",
       "publisher": "Project Gutenberg"
     },
     {
@@ -997,7 +997,7 @@
       "licenseNotes": "Project Gutenberg eBooks 77576. Each file's header says it is free to use in the United States. Proof pages: https://www.gutenberg.org/ebooks/77576. File SHA-256: #77576 2a50a9cb4e98ab58a01fc6e11df700a9ab685b638d52be954fc0a7467eb598cb. Scripture references are linked where the book importer recognizes them. CrossWire's Summa module is not used.",
       "sourceUrl": "https://www.gutenberg.org/cache/epub/77576/pg77576.txt",
       "proofUrl": "https://www.gutenberg.org/ebooks/77576",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-23",
       "publisher": "Project Gutenberg"
     },
     {
@@ -1021,7 +1021,7 @@
       "licenseNotes": "SermonIndex siwhedon.conf: DistributionLicense=Public Domain. Daniel Whedon's commentary.",
       "sourceUrl": "https://www.sermonindex.net/modules/sword/siwhedon.zip",
       "proofUrl": "https://www.sermonindex.net/commentary/whedon/",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-28",
       "publisher": "SermonIndex"
     },
     {
@@ -1069,7 +1069,7 @@
       "licenseNotes": "SermonIndex sidarbysyn.conf: DistributionLicense=Public Domain. J. N. Darby, Synopsis of the Books of the Bible. The conf describes the New Testament synopsis.",
       "sourceUrl": "https://www.sermonindex.net/modules/sword/sidarbysyn.zip",
       "proofUrl": "https://www.sermonindex.net/commentary/darby-s-n-t-synopsis/",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-28",
       "publisher": "SermonIndex"
     },
     {
@@ -1165,7 +1165,7 @@
       "licenseNotes": "SermonIndex silapide.conf: DistributionLicense=Public Domain. Cornelius à Lapide, translated by Thomas W. Mossman, 1876–1886.",
       "sourceUrl": "https://www.sermonindex.net/modules/sword/silapide.zip",
       "proofUrl": "https://www.sermonindex.net/commentary/lapide/",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-28",
       "publisher": "SermonIndex"
     },
     {
@@ -1309,7 +1309,7 @@
       "licenseNotes": "SermonIndex sischaff.conf: DistributionLicense=Public Domain. Philip Schaff, ed., Popular Commentary on the New Testament.",
       "sourceUrl": "https://www.sermonindex.net/modules/sword/sischaff.zip",
       "proofUrl": "https://www.sermonindex.net/commentary/schaff/",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-28",
       "publisher": "SermonIndex"
     },
     {
@@ -1561,7 +1561,7 @@
       "licenseNotes": "SermonIndex sitscott.conf: DistributionLicense=Public Domain. Thomas Scott, Explanatory Notes on the Bible.",
       "sourceUrl": "https://www.sermonindex.net/modules/sword/sitscott.zip",
       "proofUrl": "https://www.sermonindex.net/commentary/tscott/",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-28",
       "publisher": "SermonIndex"
     },
     {
@@ -1573,7 +1573,7 @@
       "licenseNotes": "Project Gutenberg eBooks Julian #52958. Proof pages: https://www.gutenberg.org/ebooks/52958. File SHA-256: #52958 2e01d1a44b27b001b51053053fe69db771a6609edbbbc5a7fb31da9d4b3cc4b9.",
       "sourceUrl": "https://www.gutenberg.org/cache/epub/52958/pg52958.txt",
       "proofUrl": "https://www.gutenberg.org/ebooks/52958",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-23",
       "publisher": "Project Gutenberg"
     },
     {
@@ -1585,7 +1585,7 @@
       "licenseNotes": "Project Gutenberg eBooks Boethius #14328. Proof pages: https://www.gutenberg.org/ebooks/14328. File SHA-256: #14328 82257f260aeb9f1f2d197ceb18aec1180c7a831fe6437a642f6ba5b32f44cdbd.",
       "sourceUrl": "https://www.gutenberg.org/cache/epub/14328/pg14328.txt",
       "proofUrl": "https://www.gutenberg.org/ebooks/14328",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-23",
       "publisher": "Project Gutenberg"
     },
     {
@@ -1597,7 +1597,7 @@
       "licenseNotes": "Project Gutenberg eBooks Wilberforce #25709. Proof pages: https://www.gutenberg.org/ebooks/25709. File SHA-256: #25709 d95aa852da7c685fa40b37282c8950b00b2ecfb174ce2a73470ef44684669ddd.",
       "sourceUrl": "https://www.gutenberg.org/cache/epub/25709/pg25709.txt",
       "proofUrl": "https://www.gutenberg.org/ebooks/25709",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-11-23",
       "publisher": "Project Gutenberg"
     },
     {
@@ -3977,18 +3977,6 @@
       "publisher": "Christian Classics Ethereal Library"
     },
     {
-      "id": "imitation-of-christ",
-      "title": "The Imitation of Christ",
-      "short": "Imitation of Christ",
-      "type": "book",
-      "license": "Public domain in the USA",
-      "licenseNotes": "English translation by William Benham (1831–1910). Pre-1929 public-domain translation. Gutenberg eBook #1653. Translator: Rev. William Benham. Project Gutenberg eBook #1653. Public domain in the United States. Gutenberg header, footer, and transcriber notes were omitted. Downloaded 2026-11-23.",
-      "sourceUrl": "https://www.gutenberg.org/cache/epub/1653/pg1653.txt",
-      "proofUrl": "https://www.gutenberg.org/ebooks/1653",
-      "downloadedAt": "2026-11-23",
-      "publisher": "Project Gutenberg"
-    },
-    {
       "id": "ineffable-glory",
       "title": "The Ineffable Glory: Thoughts on the Resurrection",
       "short": "Ineffable Glory",
@@ -4839,6 +4827,798 @@
       "proofUrl": "https://archive.org/details/shorttalks00mood",
       "downloadedAt": "2026-11-23",
       "publisher": "Internet Archive"
+    },
+    {
+      "id": "spirits-in-bondage",
+      "title": "Spirits in Bondage",
+      "short": "Spirits in Bondage",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "C. S. Lewis, Spirits in Bondage, 1919. Lewis died 22 November 1963. Public domain in the United States. A life+70 term outside the United States runs until 1 January 2034.",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2003/pg2003.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/2003",
+      "downloadedAt": "2026-11-15",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "confessions",
+      "title": "The Confessions of St. Augustine",
+      "short": "The Confessions of St. Augustine",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/3296/pg3296.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/3296",
+      "downloadedAt": "2026-11-15",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "evangelists",
+      "title": "Testimony of the Four Evangelists",
+      "short": "Testimony of the Four Evangelists",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/34989/pg34989.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/34989",
+      "downloadedAt": "2026-11-15",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "brainerd",
+      "title": "The Life of Rev. David Brainerd",
+      "short": "The Life of Rev. David Brainerd",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/65066/pg65066.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/65066",
+      "downloadedAt": "2026-11-15",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "way-to-god",
+      "title": "The Way to God and How to Find It",
+      "short": "The Way to God and How to Find It",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/30449/pg30449.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/30449",
+      "downloadedAt": "2026-11-16",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "my-utmost",
+      "title": "My Utmost for His Highest",
+      "short": "My Utmost for His Highest",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "Oswald Chambers, compiled by Biddy Chambers, 1927. Biddy Chambers died 15 January 1966. Public domain in the United States. A life+70 term outside the United States runs until 1 January 2037. First published in 1927 by Simpkin & Marshall. A 1927 publication entered the US public domain on 1 January 2023, at the end of the 95-year term. The file is a retyped transcription of the classic wording (Moffatt and Revised Version quotations, not the 1992 updated edition). The 1935 Dodd, Mead renewal covers only new matter added in that edition, not this 1927 text.",
+      "sourceUrl": "https://ia803209.us.archive.org/29/items/my-utmost-for-his-highest-chambers/My%20Utmost%20for%20His%20Highest%20-%20Chambers.pdf",
+      "proofUrl": "https://archive.org/details/my-utmost-for-his-highest-chambers https://www.oswaldchambers.co.uk/biography/my-utmost/",
+      "downloadedAt": "2026-11-15",
+      "publisher": "Internet Archive"
+    },
+    {
+      "id": "large-catechism",
+      "title": "Luther's Large Catechism",
+      "short": "Luther's Large Catechism",
+      "type": "book",
+      "license": "Public Domain (US)",
+      "licenseNotes": "Bente and Dau translation from the 1921 Concordia Triglotta. A 1921 US publication is in the public domain. The Internet Archive file is marked not in copyright.",
+      "sourceUrl": "https://archive.org/download/martinlutherslar01722gut/lrgct10.txt",
+      "proofUrl": "https://archive.org/details/martinlutherslar01722gut",
+      "downloadedAt": "2026-11-15",
+      "publisher": "Internet Archive"
+    },
+    {
+      "id": "justin-apology",
+      "title": "The First Apology of Justin Martyr",
+      "short": "The First Apology of Justin Martyr",
+      "type": "book",
+      "license": "Public Domain (US)",
+      "licenseNotes": "1912 John Grant edition. A 1912 publication is in the US public domain.",
+      "sourceUrl": "https://archive.org/download/firstapologyofju0000john/firstapologyofju0000john_djvu.txt",
+      "proofUrl": "https://archive.org/details/firstapologyofju0000john",
+      "downloadedAt": "2026-11-15",
+      "publisher": "Internet Archive"
+    },
+    {
+      "id": "biblical-psychology",
+      "title": "Biblical Psychology",
+      "short": "Biblical Psychology",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://archive.org/download/biblicalpsycholo00cham/biblicalpsycholo00cham_djvu.txt",
+      "proofUrl": "https://archive.org/details/biblicalpsycholo00cham",
+      "downloadedAt": "2026-11-15",
+      "publisher": "Internet Archive"
+    },
+    {
+      "id": "pursuit-of-god",
+      "title": "The Pursuit of God",
+      "short": "The Pursuit of God",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "A. W. Tozer, The Pursuit of God, 1948. Tozer died 12 May 1963. Public domain in the United States. A life+70 term outside the United States runs until 1 January 2034.",
+      "sourceUrl": "https://www.gutenberg.org/files/25141/25141-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/25141",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "orthodoxy",
+      "title": "Orthodoxy",
+      "short": "Orthodoxy",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/16769/16769-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/16769",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "everlasting-man",
+      "title": "The Everlasting Man",
+      "short": "The Everlasting Man",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/65688/65688-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/65688",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "heretics",
+      "title": "Heretics",
+      "short": "Heretics",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/470/470-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/470",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "dymer",
+      "title": "Dymer",
+      "short": "Dymer",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "C. S. Lewis, Dymer, 1926. Lewis died 22 November 1963. Public domain in the United States. A life+70 term outside the United States runs until 1 January 2034.",
+      "sourceUrl": "https://www.gutenberg.org/files/70106/70106-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/70106",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "city-of-god-1",
+      "title": "The City of God, Volume I",
+      "short": "The City of God, Volume I",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/45304/45304-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/45304",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "city-of-god-2",
+      "title": "The City of God, Volume II",
+      "short": "The City of God, Volume II",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/45305/45305-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/45305",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "imitation",
+      "title": "The Imitation of Christ",
+      "short": "The Imitation of Christ",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "English translation by William Benham (1831–1910). Pre-1929 public-domain translation. Gutenberg eBook #1653. Public domain in the United States. Gutenberg header, footer, and transcriber notes were omitted. Downloaded 2026-11-23.",
+      "sourceUrl": "https://www.gutenberg.org/files/1653/1653-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/1653",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "pilgrim",
+      "title": "The Pilgrim's Progress",
+      "short": "The Pilgrim's Progress",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/131/131-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/131",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "analogy",
+      "title": "The Analogy of Religion",
+      "short": "The Analogy of Religion",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/53346/53346-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/53346",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "pensees",
+      "title": "Pascal's Pensées",
+      "short": "Pascal's Pensées",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/18269/18269-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/18269",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "institutes-1",
+      "title": "Institutes of the Christian Religion, Volume I",
+      "short": "Institutes of the Christian Religion, Volume I",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/45001/45001-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/45001",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "institutes-2",
+      "title": "Institutes of the Christian Religion, Volume II",
+      "short": "Institutes of the Christian Religion, Volume II",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/64392/64392-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/64392",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "luther-galatians",
+      "title": "Commentary on Galatians",
+      "short": "Commentary on Galatians",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/1549/1549-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/1549",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "ninety-five-theses",
+      "title": "The Ninety-five Theses",
+      "short": "The Ninety-five Theses",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/274/274-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/274",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "christian-liberty",
+      "title": "Concerning Christian Liberty",
+      "short": "Concerning Christian Liberty",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/1911/1911-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/1911",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "luther-table-talk",
+      "title": "Selections from the Table Talk of Martin Luther",
+      "short": "Selections from the Table Talk of Martin Luther",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/9841/9841-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/9841",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "small-catechism",
+      "title": "Luther's Small Catechism",
+      "short": "Luther's Small Catechism",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/1670/1670-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/1670",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "knox-reformation",
+      "title": "The History of the Reformation of Religion in Scotland",
+      "short": "The History of the Reformation of Religion in Scotland",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/48250/48250-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/48250",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "baxter-ethics",
+      "title": "A Christian Directory: Christian Ethics",
+      "short": "A Christian Directory: Christian Ethics",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/41633/41633-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/41633",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "saints-rest",
+      "title": "The Saint's Everlasting Rest",
+      "short": "The Saint's Everlasting Rest",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/58135/58135-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/58135",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "whitefield-1",
+      "title": "The Works of George Whitefield, Volume 1",
+      "short": "The Works of George Whitefield, Volume 1",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/68976/68976-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/68976",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "wicket-gate",
+      "title": "Around the Wicket Gate",
+      "short": "Around the Wicket Gate",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/60669/60669-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/60669",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "gleanings",
+      "title": "Gleanings among the Sheaves",
+      "short": "Gleanings among the Sheaves",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/42657/42657-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/42657",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "treasury-david-1",
+      "title": "The Treasury of David, Volume 1",
+      "short": "The Treasury of David, Volume 1",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/79723/79723-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/79723",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "practical-religion",
+      "title": "Practical Religion",
+      "short": "Practical Religion",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/38162/38162-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/38162",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "augsburg",
+      "title": "The Augsburg Confession",
+      "short": "The Augsburg Confession",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "The source file states that the text may be copied. Proof page records the edition.",
+      "sourceUrl": "https://www.gutenberg.org/files/275/275-0.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/275",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "bondage-of-the-will",
+      "title": "The Bondage of the Will",
+      "short": "The Bondage of the Will",
+      "type": "book",
+      "license": "Public Domain (US)",
+      "licenseNotes": "Henry Cole’s English translation, London, 1823 (public domain). Rebuilt from the CCEL ThML text. The 1931 Atherton preface is omitted. Downloaded 2026-11-23 from ccel.org/ccel/luther/bondage.xml.",
+      "sourceUrl": "https://ccel.org/ccel/luther/bondage.xml",
+      "proofUrl": "https://www.ccel.org/ccel/luther/bondage.html",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Christian Classics Ethereal Library"
+    },
+    {
+      "id": "paley-natural",
+      "title": "Natural Theology",
+      "short": "Natural Theology",
+      "type": "book",
+      "license": "Public Domain (US)",
+      "licenseNotes": "Internet Archive item naturaltheologyo0000pale_u9a3, 1869 Gould and Lincoln (Boston) edition (confirmed via archive.org/metadata: creator William Paley, date 1869, publisher Gould and Lincoln). Public domain by date (pre-1931 US publication). Downloaded 2026-11-23. OCR text (archive.org djvu transcription); expect occasional misread characters.",
+      "sourceUrl": "https://archive.org/download/naturaltheologyo0000pale_u9a3/naturaltheologyo0000pale_u9a3_djvu.txt",
+      "proofUrl": "https://archive.org/details/naturaltheologyo0000pale_u9a3",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Internet Archive"
+    },
+    {
+      "id": "practice-of-the-presence",
+      "title": "The Practice of the Presence of God",
+      "short": "The Practice of the Presence of God",
+      "type": "book",
+      "license": "Public Domain (US)",
+      "licenseNotes": "1900 Judson Press edition of the seventeenth-century conversations and letters. Gutenberg eBook 5657 is a different, copyrighted file and is not used.",
+      "sourceUrl": "https://archive.org/download/practiceofpresen00lawr_1/practiceofpresen00lawr_1_djvu.txt",
+      "proofUrl": "https://archive.org/details/practiceofpresen00lawr_1",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Internet Archive"
+    },
+    {
+      "id": "method-for-prayer",
+      "title": "A Method for Prayer",
+      "short": "A Method for Prayer",
+      "type": "book",
+      "license": "Public Domain (US)",
+      "licenseNotes": "1750 edition. The page images may have separate scan restrictions; only the OCR text of this public-domain book is hosted.",
+      "sourceUrl": "https://archive.org/download/bim_eighteenth-century_a-method-for-prayer-wit_henry-matthew_1750/bim_eighteenth-century_a-method-for-prayer-wit_henry-matthew_1750_djvu.txt",
+      "proofUrl": "https://archive.org/details/bim_eighteenth-century_a-method-for-prayer-wit_henry-matthew_1750",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Internet Archive"
+    },
+    {
+      "id": "london-baptist-1689",
+      "title": "The 1689 Baptist Confession of Faith",
+      "short": "The 1689 Baptist Confession of Faith",
+      "type": "book",
+      "license": "Public domain",
+      "licenseNotes": "Wikisource categories this page PD-old. Wiki contributions are credited.",
+      "sourceUrl": "https://en.wikisource.org/w/api.php?action=parse&page=1689%20Baptist%20Confession%20of%20Faith&prop=wikitext&format=json",
+      "proofUrl": "https://en.wikisource.org/wiki/1689_Baptist_Confession_of_Faith",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Wikisource"
+    },
+    {
+      "id": "mortification",
+      "title": "Of the Mortification of Sin in Believers",
+      "short": "Of the Mortification of Sin in Believers",
+      "type": "book",
+      "license": "CC0 1.0",
+      "licenseNotes": "1668 edition. The Text Creation Partnership waived its rights in the keyed text under CC0. Page images are not hosted.",
+      "sourceUrl": "https://raw.githubusercontent.com/textcreationpartnership/A53715/master/A53715.xml",
+      "proofUrl": "https://quod.lib.umich.edu/e/eebo/A53715.0001.001",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Text Creation Partnership"
+    },
+    {
+      "id": "bruised-reed",
+      "title": "The Bruised Reed",
+      "short": "The Bruised Reed",
+      "type": "book",
+      "license": "CC0 1.0",
+      "licenseNotes": "1630 edition, EEBO-TCP A12171, CC0 1.0. Illegible gaps filled only from the public-domain 1862 Nichol/Grosart Complete Works, vol. 1, when uniquely recoverable. Downloaded 2026-11-23. Page images are not hosted.",
+      "sourceUrl": "https://raw.githubusercontent.com/textcreationpartnership/A12171/master/A12171.xml",
+      "proofUrl": "https://quod.lib.umich.edu/e/eebo/A12171.0001.001",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Text Creation Partnership"
+    },
+    {
+      "id": "precious-remedies",
+      "title": "Precious Remedies Against Satan's Devices",
+      "short": "Precious Remedies Against Satan's Devices",
+      "type": "book",
+      "license": "CC0 1.0",
+      "licenseNotes": "1658 edition. The EEBO-TCP Phase 2 file states a CC0 waiver for the keyed text. Page images are not hosted.",
+      "sourceUrl": "https://raw.githubusercontent.com/textcreationpartnership/A77614/master/A77614.xml",
+      "proofUrl": "https://quod.lib.umich.edu/e/eebo2/A77614.0001.001",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Text Creation Partnership"
+    },
+    {
+      "id": "watson-body",
+      "title": "A Body of Practical Divinity",
+      "short": "A Body of Practical Divinity",
+      "type": "book",
+      "license": "Public Domain (US)",
+      "licenseNotes": "1692 Body of Practical Divinity (Body of Divinity, Ten Commandments, and Lord’s Prayer) from public-domain CCEL texts of the 19th-century edition, including Spurgeon’s memoir. Downloaded 2026-11-23.",
+      "sourceUrl": "https://ccel.org/ccel/watson/divinity.xml",
+      "proofUrl": "https://ccel.org/ccel/watson/divinity.html",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Christian Classics Ethereal Library"
+    },
+    {
+      "id": "je-chazars",
+      "title": "Chazars",
+      "short": "Chazars",
+      "type": "book",
+      "license": "Public Domain (US, pub. 1903)",
+      "licenseNotes": "Herman Rosenthal, “Chazars,” in The Jewish Encyclopedia, vol. 4, pp. 1–7, New York: Funk & Wagnalls, 1903 (the volume covering Chazars–Dreyfus Case). US publication, 1903, and therefore public domain in the United States. Hosted text is the 1903 article body. Modern site chrome, the “Images of pages” widget, and later site notes were stripped. Source page: https://jewishencyclopedia.com/articles/4279-chazars. Proof scan of vol. 4: https://archive.org/details/jewishencycloped04sing.",
+      "sourceUrl": "https://jewishencyclopedia.com/articles/4279-chazars",
+      "proofUrl": "https://archive.org/details/jewishencycloped04sing",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Funk & Wagnalls / jewishencyclopedia.com transcription of the 1903 text"
+    },
+    {
+      "id": "eb1911-khazars",
+      "title": "Khazars (Encyclopædia Britannica, 1911)",
+      "short": "Khazars (1911)",
+      "type": "book",
+      "license": "Public Domain (US, pub. 1910–1911)",
+      "licenseNotes": "“Khazars,” Encyclopædia Britannica, 11th edition, vol. 15 (1910–1911), signed P. L. G. and C. El. (Philip Lyttelton Gell and Charles Eliot). Published 1910–1911 and therefore public domain in the United States. Text taken from the Wikisource transclusion of the 1911 pages; Wikisource navigation, “See also,” and sister-project chrome were stripped. https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Khazars",
+      "sourceUrl": "https://en.wikisource.org/w/api.php?action=parse&page=1911_Encyclop%C3%A6dia_Britannica/Khazars&prop=wikitext|text&format=json",
+      "proofUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Khazars",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Wikisource (1911 Encyclopædia Britannica)"
+    },
+    {
+      "id": "halevi-kuzari",
+      "title": "Kitab al-Khazari (The Kuzari)",
+      "short": "The Kuzari",
+      "type": "book",
+      "license": "Public Domain (US, pub. 1905)",
+      "licenseNotes": "Judah Halevi, Kitab al-Khazari, translated from the Arabic by Hartwig Hirschfeld. London: George Routledge & Sons; New York: E. P. Dutton, 1905. US and UK publication in 1905; Hirschfeld died 1934. The 1905 translation is public domain in the United States. The dialogue (Parts One–Five and the Conclusion) is taken from the Wikisource transcription of the 1905 Hirschfeld text. The title page, preface, contents, and introduction are from the 1905 edition (Internet Archive scan judahhalleviskit00juda), with running heads and scan artifacts removed. Hirschfeld’s 1905 Annotations and Indices are omitted. The 1964 Schocken introduction by Henry Slonimsky and all later translations were not used. https://en.wikisource.org/wiki/Kitab_al_Khazari https://archive.org/details/judahhalleviskit00juda",
+      "sourceUrl": "https://en.wikisource.org/wiki/Kitab_al_Khazari",
+      "proofUrl": "https://archive.org/details/judahhalleviskit00juda",
+      "downloadedAt": "2026-11-23",
+      "publisher": "Wikisource (1905 Hirschfeld text) and 1905 Routledge/Dutton scan"
+    },
+    {
+      "id": "schechter-khazar-document",
+      "title": "An Unknown Khazar Document",
+      "short": "Unknown Khazar Document",
+      "type": "book",
+      "license": "Public Domain (US, pub. 1912)",
+      "licenseNotes": "Solomon Schechter, “An Unknown Khazar Document,” Jewish Quarterly Review, New Series, vol. 3, no. 2 (October 1912), pp. 181–219, published in Philadelphia by The Dropsie College for Hebrew and Cognate Learning. A 1912 US publication, and therefore public domain in the United States. The English introduction and translation are taken from the public-domain JSTOR Early Journal Content scan (Internet Archive item jstor-1451142 / 1451142.pdf), with the modern JSTOR cover notice and running heads removed. The Hebrew text is Schechter’s 1912 typeset edition of Cambridge Genizah fragment T-S Misc. 35.38, transcribed from the same 1912 pages. The photographic facsimile plates of the manuscript are not included. https://archive.org/details/jstor-1451142",
+      "sourceUrl": "https://archive.org/download/jstor-1451142/1451142.pdf",
+      "proofUrl": "https://archive.org/details/jstor-1451142",
+      "downloadedAt": "2026-11-23",
+      "publisher": "The Dropsie College / Jewish Quarterly Review (1912)"
+    },
+    {
+      "id": "tacitus-annals",
+      "title": "The Annals of Tacitus",
+      "short": "Tacitus, Annals",
+      "type": "book",
+      "license": "Public Domain",
+      "licenseNotes": "Translation of Alfred John Church and William Jackson Brodribb (Macmillan, 1876); public domain (published 1876; translators died 1912 and 1905). Text from Wikisource, The Annals (Tacitus), marked PD-old for both original and translation; Book 1 rev 16472770; Book 2 rev 5525221; Book 3 rev 3755509; Book 4 rev 12910221; Book 5 rev 12622594; Book 6 rev 11374012; Book 11 rev 3764418; Book 12 rev 3773637; Book 13 rev 12622598; Book 14 rev 15882026; Book 15 rev 15815493; Book 16 rev 13622161. Downloaded 2026-11-24. Scan reference: HathiTrust record 101834847. Books 7–10 and parts of 5, 6, 11 and 16 are lost in the Latin. Scripture references are linked where the book importer recognizes them.",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)",
+      "proofUrl": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)",
+      "downloadedAt": "2026-11-24",
+      "publisher": "Wikisource"
+    },
+    {
+      "id": "tacitus-histories",
+      "title": "Tacitus: The Histories",
+      "short": "Tacitus, Histories",
+      "type": "book",
+      "license": "Public Domain",
+      "licenseNotes": "Project Gutenberg eBook(s) 16927. Each file's header says it is free to use in the United States. Translation of W. Hamilton Fyfe (Oxford, Clarendon Press, 1912); public domain in the US (published 1912). Footnotes are not included. Proof pages: https://www.gutenberg.org/ebooks/16927. File SHA-256: #16927 f245a6d4e89352bb499bf364b13874052ef31d9d3e324ee14778262d8dcddb7f. Downloaded 2026-11-24 from the PGLAF mirror (gutenberg.pglaf.org). Scripture references are linked where the book importer recognizes them.",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/16927/pg16927.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/16927",
+      "downloadedAt": "2026-11-24",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "pliny-letters",
+      "title": "Letters of Pliny the Younger",
+      "short": "Pliny, Letters",
+      "type": "book",
+      "license": "Public Domain",
+      "licenseNotes": "Project Gutenberg eBook(s) 2811. Each file's header says it is free to use in the United States. Translation of William Melmoth, revised by F. C. T. Bosanquet; public domain. Proof pages: https://www.gutenberg.org/ebooks/2811. File SHA-256: #2811 38246747bde7ef4da17603bee74b5344cc1502f8e41d6515fe72651ca0e8fa9a. Downloaded 2026-11-24 from the PGLAF mirror (gutenberg.pglaf.org). Scripture references are linked where the book importer recognizes them.",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2811/pg2811.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/2811",
+      "downloadedAt": "2026-11-24",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "suetonius-twelve-caesars",
+      "title": "The Lives of the Twelve Caesars",
+      "short": "Suetonius",
+      "type": "book",
+      "license": "Public Domain",
+      "licenseNotes": "Project Gutenberg eBook(s) 6400. Each file's header says it is free to use in the United States. Translation of Alexander Thomson, revised by T. Forester (Bohn, 1855); public domain. Proof pages: https://www.gutenberg.org/ebooks/6400. File SHA-256: #6400 ce62a16afa01bbf5c597788d8c73290ad7bc8ac09a5c87ed9b5c8010c1a9687f. Downloaded 2026-11-24 from the PGLAF mirror (gutenberg.pglaf.org). Scripture references are linked where the book importer recognizes them.",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/6400/pg6400.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/6400",
+      "downloadedAt": "2026-11-24",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "herodotus-histories",
+      "title": "The History of Herodotus",
+      "short": "Herodotus",
+      "type": "book",
+      "license": "Public Domain",
+      "licenseNotes": "Project Gutenberg eBook(s) 2707, 2456. Each file's header says it is free to use in the United States. Translation of G. C. Macaulay (Macmillan, 1890); public domain. Macaulay's note numbers are removed from the running text; his notes are not included. Proof pages: https://www.gutenberg.org/ebooks/2707 https://www.gutenberg.org/ebooks/2456. File SHA-256: #2707 b4a845d38e9051690201561803d2aa83f6589a7b3f80273b97d79801981e64a3; #2456 7b28f25dbed0064cd8f66c662eaa776cccd535cdeb6e3ff94c37dd1cc2a752db. Downloaded 2026-11-24 from the PGLAF mirror (gutenberg.pglaf.org). Scripture references are linked where the book importer recognizes them.",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+      "proofUrl": "https://www.gutenberg.org/ebooks/2707",
+      "downloadedAt": "2026-11-24",
+      "publisher": "Project Gutenberg"
+    },
+    {
+      "id": "philo-yonge-4",
+      "title": "The Works of Philo Judaeus, Volume IV",
+      "short": "Philo, vol. IV",
+      "type": "book",
+      "license": "Public Domain",
+      "licenseNotes": "Translated by C. D. Yonge (London: Henry G. Bohn, 1855), Bohn's Ecclesiastical Library. Public domain (published 1855; Yonge died 1891). Includes Against Flaccus and On the Embassy to Gaius (Pilate and the shields, sections 38). Text is the OCR layer of the University of Toronto scan https://archive.org/details/worksphilojudaeu04philuoft, cleaned (running heads, page numbers and most footnotes removed; line-end hyphens joined). A few scanning errors may remain. Volumes I–III are not included in this batch. Downloaded 2026-11-24. File SHA-256: f5e3f6e574e139a109380fa2e886278126d9ccc311999b769258c57edfce7c90. Scripture references are linked where the book importer recognizes them.",
+      "sourceUrl": "https://archive.org/details/worksphilojudaeu04philuoft",
+      "proofUrl": "https://archive.org/details/worksphilojudaeu04philuoft",
+      "downloadedAt": "2026-11-24",
+      "publisher": "Internet Archive"
+    },
+    {
+      "id": "eusebius-preparation",
+      "title": "Preparation for the Gospel",
+      "short": "Eusebius, Preparation",
+      "type": "book",
+      "license": "Public Domain",
+      "licenseNotes": "Eusebius, Praeparatio Evangelica, translated by E. H. Gifford (Oxford: Clarendon Press, 1903). Public domain (published 1903; Gifford died 1905). Transcription by Roger Pearse (2003) at tertullian.org, which states on every page: 'All material on this page is in the public domain - copy freely.' Proof: https://www.tertullian.org/fathers/eusebius_pe_09_book9.htm . Scan of the printed translation: https://archive.org/details/p1evangelicaepra03euse and https://archive.org/details/p2evangelicaepra03euse . Gifford's chapter tables and footnote lists are not included. Downloaded 2026-11-24. Not from CCEL. Scripture references are linked where the book importer recognizes them.",
+      "sourceUrl": "https://www.tertullian.org/fathers/index.htm#Praeparatio_Evangelica_(The_Preparation_of_the_Gospel)",
+      "proofUrl": "https://www.tertullian.org/fathers/eusebius_pe_09_book9.htm",
+      "downloadedAt": "2026-11-24",
+      "publisher": "tertullian.org"
+    },
+    {
+      "id": "julius-africanus-anf6",
+      "title": "Julius Africanus: Extant Writings",
+      "short": "Julius Africanus",
+      "type": "book",
+      "license": "Public Domain",
+      "licenseNotes": "The Ante-Nicene Fathers, vol. VI (Buffalo: Christian Literature Publishing Co., 1886), the Julius Africanus section, translated by S. D. F. Salmond, with A. Cleveland Coxe's notices. Public domain (published 1886). Includes the Chronography fragment that quotes Thallus and Phlegon on the darkness at the crucifixion. Text is the OCR layer of the University of Toronto scan https://archive.org/details/antenicenefather06robeuoft, cleaned (running heads, page numbers and most footnotes removed; line-end hyphens joined). A few scanning errors may remain. Not from CCEL files. Downloaded 2026-11-24. File SHA-256: b3f43b66a7667fb0d6fc054f34a3f64b0c0d772e0734d8a24d0a1b7d305e9a67. Scripture references are linked where the book importer recognizes them.",
+      "sourceUrl": "https://archive.org/details/antenicenefather06robeuoft",
+      "proofUrl": "https://archive.org/details/antenicenefather06robeuoft",
+      "downloadedAt": "2026-11-24",
+      "publisher": "Internet Archive"
+    },
+    {
+      "id": "luckenbill-arab",
+      "title": "Ancient Records of Assyria and Babylonia",
+      "short": "Assyrian Records",
+      "type": "book",
+      "license": "Public Domain",
+      "licenseNotes": "Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, 2 vols. (University of Chicago Press, vol. I November 1926, vol. II 1927). Public domain in the United States: published 1926 and 1927, terms expired 1 January 2022 and 1 January 2023 (95 years). Text is the OCR layer of the scans at https://archive.org/details/ancient-records-of-assyria-and-babylonia-volume-1 and https://archive.org/details/ancient-records-of-assyria-and-babylonia-volume-2, cleaned (running heads, page numbers and footnotes removed; line-end hyphens joined). A few scanning errors may remain. Downloaded 2026-11-24. File SHA-256: vol. I 02b1ac793a80cfaac8a961cf965c91e8ab937672b3b07439cbc3faeb059593b3; vol. II 44d70741c7dbaee0b2631bea047feec5ee65f9631ba0744d9a6132c4b8747f72. Scripture references are linked where the book importer recognizes them.",
+      "sourceUrl": "https://archive.org/details/ancient-records-of-assyria-and-babylonia-volume-1",
+      "proofUrl": "https://archive.org/details/ancient-records-of-assyria-and-babylonia-volume-1",
+      "downloadedAt": "2026-11-24",
+      "publisher": "Internet Archive"
+    },
+    {
+      "id": "adams-synchronological-chart-1881",
+      "title": "Adams' Synchronological Chart of Universal History",
+      "short": "Adams Chart",
+      "type": "timeline",
+      "license": "Public Domain",
+      "licenseNotes": "Public domain in the United States (published before 1931; Sebastian C. Adams died in 1898). Wikimedia Commons marks the scan {{PD-Art|PD-old-100-expired}}.",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Adams_Synchronological_Chart%2C_1881.jpg",
+      "proofUrl": "https://commons.wikimedia.org/wiki/File:Adams_Synchronological_Chart,_1881.jpg",
+      "downloadedAt": "2026-11-24",
+      "publisher": "David Rumsey Map Collection"
+    },
+    {
+      "id": "people-index",
+      "title": "Bible People Index (TIPNR, Easton's & Smith's)",
+      "short": "People",
+      "type": "reference",
+      "license": "CC BY 4.0 + Public Domain",
+      "licenseNotes": "Reformatted person names, Hebrew/Greek forms, family links, and canonical verse references from STEPBible TIPNR (CC BY 4.0; AI-written @Brief, @Short, and @Article descriptions are excluded). Short biographies excerpted from Easton's Bible Dictionary (1897) and Smith's Bible Dictionary (1884), Public Domain.",
+      "sourceUrl": "https://github.com/STEPBible/STEPBible-Data",
+      "proofUrl": "https://github.com/STEPBible/STEPBible-Data#readme",
+      "downloadedAt": "2026-11-30",
+      "publisher": "Tyndale House, Cambridge (STEPBible.org) & CrossWire Bible Society"
+    },
+    {
+      "id": "historical-church-events",
+      "title": "Historical church events (councils, Reformation, missions)",
+      "short": "Church history",
+      "type": "reference",
+      "license": "CC0 1.0 Universal (place coordinates) / titles and summaries written by LightUnto",
+      "licenseNotes": "Event titles and summaries for 11 post-biblical events (4 church councils, 4 Reformation events, 3 early Protestant mission journeys) are LightUnto notes on public historical record, each linked to a Bible passage. Place coordinates for the 10 curated points are from Wikidata, CC0 1.0 Universal. 6 points inside the map's Near East/Mediterranean relief crop get a map pin; 4 outside it (Wittenberg, Serampore, Yangon, Ningbo) are cited without one.",
+      "sourceUrl": "https://www.wikidata.org/",
+      "proofUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "downloadedAt": "2026-11-30",
+      "publisher": "LightUnto"
+    },
+    {
+      "id": "latvuc",
+      "title": "Clementine Vulgate (1598)",
+      "short": "VULC",
+      "type": "bible",
+      "license": "Public Domain",
+      "licenseNotes": "eBible.org marks this Clementine Vulgate (1598) text public domain. The eBible USFM source also carries the Glossa Ordinaria (Migne, 1880) as per-verse footnotes; those are public domain too but are not ingested here, only the Vulgate verse text. The source's 73-book Catholic canon is pared to LightUnto's standard 66-book canon, the same way the Douay-Rheims (dra) is hosted; its seven deuterocanonical books are not included.",
+      "sourceUrl": "https://ebible.org/Scriptures/latVUC_usfm.zip",
+      "proofUrl": "https://ebible.org/find/details.php?id=latVUC",
+      "downloadedAt": "2026-12-01",
+      "publisher": "eBible.org"
+    },
+    {
+      "id": "blb",
+      "title": "Berean Literal Bible",
+      "short": "BLB",
+      "type": "bible",
+      "license": "Public Domain",
+      "licenseNotes": "https://berean.bible/terms.htm dedicates the Berean Bible texts to the public domain as of April 30, 2023, and its Clarification 12-1-26 states that all files offered for download on BereanBible.com, LiteralBible.com, InterlinearBible.com and AnnotatedBible.com are dedicated to the public domain, translation tables included. The publisher calls this text an early draft that will be updated. Wording unchanged, including its bracketed supplied words; converted from the official verse-per-line text file for display.",
+      "sourceUrl": "https://literalbible.com/blb.txt",
+      "proofUrl": "https://berean.bible/terms.htm",
+      "downloadedAt": "2026-12-09",
+      "publisher": "Berean Bible Translation Committee / LiteralBible.com"
+    },
+    {
+      "id": "bab",
+      "title": "Berean Annotated Bible",
+      "short": "BAB",
+      "type": "bible",
+      "license": "Public Domain",
+      "licenseNotes": "https://berean.bible/terms.htm dedicates the Berean Bible texts to the public domain as of April 30, 2023, and its Clarification 12-1-26 states that all files offered for download on BereanBible.com, LiteralBible.com, InterlinearBible.com and AnnotatedBible.com are dedicated to the public domain, translation tables included. The publisher calls this text an early draft that will be updated. It is the BSB with the publisher's own markings kept as printed: (emphasis and names), {Hebrew and Greek words}, [alternate manuscripts], \\literal translation/, <measurements and cross references>, and you⁺ for a plural you. Wording unchanged; converted from the official verse-per-line text file for display.",
+      "sourceUrl": "https://annotatedbible.com/bab.txt",
+      "proofUrl": "https://berean.bible/terms.htm",
+      "downloadedAt": "2026-12-09",
+      "publisher": "Berean Bible Translation Committee / AnnotatedBible.com"
+    },
+    {
+      "id": "bsbint",
+      "title": "BSB Interlinear",
+      "short": "BSBI",
+      "type": "bible",
+      "license": "Public Domain",
+      "licenseNotes": "https://berean.bible/terms.htm dedicates the Berean Bible texts to the public domain as of April 30, 2023, and its Clarification 12-1-26 states that all files offered for download on BereanBible.com, LiteralBible.com, InterlinearBible.com and AnnotatedBible.com are dedicated to the public domain, translation tables included. Built from the official BSB translation tables: each verse's Hebrew, Aramaic or Greek words in their own order, each with the BSB's English for that word, its transliteration, parsing and Strong's number. The verse line is those English words in the same order. The BSB's English punctuation is left off because it follows English word order.",
+      "sourceUrl": "https://bereanbible.com/bsb_tables.tsv",
+      "proofUrl": "https://berean.bible/terms.htm",
+      "downloadedAt": "2026-12-09",
+      "publisher": "Berean Bible Translation Committee / BereanBible.com"
+    },
+    {
+      "id": "streams-in-the-desert",
+      "title": "Streams in the Desert",
+      "short": "Streams in the Desert",
+      "type": "book",
+      "license": "Public domain in the USA",
+      "licenseNotes": "Mrs. Chas. E. Cowman (Lettie Burd Cowman, died 17 April 1960), first published in 1925. Public domain in the United States: a work published in 1925 entered the US public domain on 1 January 2021, at the end of the 95-year term. Outside the United States the life+70 term runs until the end of 2030. This is the original 1925 text, read from page images of the eleventh edition printed in 1931 (Oriental Missionary Society; its copyright page reads only Copyright 1925) and checked against six more printings of the same work (the 15th, 20th, 21st (two copies), 22nd and 25th printings, each marked only Copyright 1925), in which a day-by-day comparison of all seven copies found no sign of revised text. The later editions marked Copyright 1950, 1953 renewal and 1965, and the 1997 revision, were not used. The text was proofread against the page images; scripture references keep the printed numbers, including the few printed slips.",
+      "sourceUrl": "https://archive.org/details/streamsindesert0000mrsc_z0i3",
+      "proofUrl": "https://archive.org/details/streamsindesert0000mrsc_z0i3 https://archive.org/details/streamsindesert0000mrsc https://en.wikipedia.org/wiki/Lettie_Cowman",
+      "downloadedAt": "2026-12-10",
+      "publisher": "Internet Archive"
     }
   ],
   "skipped": [
@@ -4931,11 +5711,6 @@
       "id": "ccel-direct",
       "title": "CCEL website editions of Henry, JFB, and Gill",
       "reason": "CCEL's terms for its electronic editions are easy to confuse with the public-domain status of the underlying books. Those website files are not downloaded. Commentaries come from SWORD modules whose configuration says DistributionLicense=Public Domain."
-    },
-    {
-      "id": "blb",
-      "title": "Berean Literal Bible",
-      "reason": "https://berean.bible/terms.htm dedicates the Berean texts to the public domain, but eBible.org has no engblb archive and no separate official USFM download for the Literal Bible was found. The Majority Standard Bible (engmsb) is imported instead."
     },
     {
       "id": "bishops",
@@ -5100,7 +5875,7 @@
     {
       "id": "book-westminster-1946",
       "title": "Westminster Confession (Wikisource Carruthers text)",
-      "reason": "The Wikisource page is S. W. Carruthers's 1946 transcription. That edition is not hosted. The confession is in Schaff, Creeds of Christendom, Volume III."
+      "reason": "The Wikisource page is S. W. Carruthers's 1946 transcription. That edition is not hosted. The 1646 confession and the 1647 catechisms are hosted from the CrossWire Westminster module."
     },
     {
       "id": "book-belgic",
@@ -5229,13 +6004,13 @@
     },
     {
       "id": "tell-el-farah",
-      "title": "No Commons photo passed both the per-file license check and a visual check (wrong subject, museum object, drawing, or modern scene)",
-      "reason": "No Commons photo passed both the per-file license check and a visual check (wrong subject, museum object, drawing, or modern scene). Site is kept without a photo."
+      "title": "Commons results were a figurine, a map, or unrelated art (Tirzah Garwood)",
+      "reason": "Commons results were a figurine, a map, or unrelated art (Tirzah Garwood). No photo of the tell itself passed the visual check."
     },
     {
       "id": "tel-taanach",
-      "title": "No Commons photo passed both the per-file license check and a visual check (wrong subject, museum object, drawing, or modern scene)",
-      "reason": "No Commons photo passed both the per-file license check and a visual check (wrong subject, museum object, drawing, or modern scene). Site is kept without a photo."
+      "title": "Commons results were a drawing of an oil press, a terracotta in a museum, a peanut harvest, or unrelated images",
+      "reason": "Commons results were a drawing of an oil press, a terracotta in a museum, a peanut harvest, or unrelated images. No photo of the tell itself passed the visual check."
     },
     {
       "id": "sepphoris",
@@ -5244,8 +6019,8 @@
     },
     {
       "id": "nazareth-village",
-      "title": "Nazareth: no single excavated site to pin beyond the town; traditional churches only",
-      "reason": "Nazareth: no single excavated site to pin beyond the town; traditional churches only. Left out of the first set."
+      "title": "No single excavated village site was added",
+      "reason": "No single excavated village site was added. The traditional churches are now in the list as church-of-annunciation (Church of the Annunciation and St Joseph's Church)."
     },
     {
       "id": "qantir",
@@ -5324,8 +6099,8 @@
     },
     {
       "id": "step-tipnr",
-      "title": "STEPBible TIPNR",
-      "reason": "Not imported. The owner asked that its descriptions, including any AI-written ones, stay out. People and places remain a later stage."
+      "title": "STEPBible TIPNR (AI descriptions)",
+      "reason": "TIPNR's AI-written descriptions (@Brief, @Short, and @Article) are never imported or stored. Only TIPNR's names, original-language forms, family links, and canonical verse references (CC BY 4.0) are reformatted for Illuminations People cards, paired with public-domain bios from Easton's and Smith's."
     },
     {
       "id": "book-grayzel-history",
@@ -5491,6 +6266,121 @@
       "id": "road-photo-bethel-engravings",
       "title": "Nineteenth-century Bethel engravings",
       "reason": "The Beitîn plates are book engravings, not photographs of the surviving site."
+    },
+    {
+      "id": "qumran-cave-2",
+      "title": "No openly licensed photo could be confirmed as Cave 2 rather than a generic Qumran cliff or another numbered cave",
+      "reason": "No openly licensed photo could be confirmed as Cave 2 rather than a generic Qumran cliff or another numbered cave."
+    },
+    {
+      "id": "qumran-cave-3",
+      "title": "No openly licensed photo could be confirmed as Cave 3 rather than a generic Qumran cliff or another numbered cave",
+      "reason": "No openly licensed photo could be confirmed as Cave 3 rather than a generic Qumran cliff or another numbered cave. The Copper Scroll photos belong on the manuscript entry; they are museum objects, not the cave."
+    },
+    {
+      "id": "qumran-cave-5",
+      "title": "No openly licensed photo could be confirmed as Cave 5 rather than Cave 4 or a generic Qumran cliff",
+      "reason": "No openly licensed photo could be confirmed as Cave 5 rather than Cave 4 or a generic Qumran cliff."
+    },
+    {
+      "id": "qumran-cave-6",
+      "title": "No openly licensed photo of Cave 6 itself passed the license and visual check",
+      "reason": "No openly licensed photo of Cave 6 itself passed the license and visual check."
+    },
+    {
+      "id": "qumran-cave-7",
+      "title": "Only fragment images (7Q4 and related) were found; those are manuscript objects, not a photo of the cave",
+      "reason": "Only fragment images (7Q4 and related) were found; those are manuscript objects, not a photo of the cave."
+    },
+    {
+      "id": "qumran-cave-8",
+      "title": "No openly licensed photo could be confirmed as Cave 8 rather than a generic Qumran cliff",
+      "reason": "No openly licensed photo could be confirmed as Cave 8 rather than a generic Qumran cliff."
+    },
+    {
+      "id": "qumran-cave-9",
+      "title": "No openly licensed photo could be confirmed as Cave 9 rather than a generic Qumran cliff",
+      "reason": "No openly licensed photo could be confirmed as Cave 9 rather than a generic Qumran cliff."
+    },
+    {
+      "id": "dishna",
+      "title": "No openly licensed photo of the Dishna / Jabal Abu Mana find area was found",
+      "reason": "No openly licensed photo of the Dishna / Jabal Abu Mana find area was found. The papyri were not excavated in a controlled, photographable site."
+    },
+    {
+      "id": "kurkh",
+      "title": "No openly licensed photo of the tell at Üçtepe (Kurkh) passed the license and visual check",
+      "reason": "No openly licensed photo of the tell at Üçtepe (Kurkh) passed the license and visual check. The Kurkh monoliths are museum objects."
+    },
+    {
+      "id": "caiaphas-tomb",
+      "title": "The 1990 tomb was sealed again",
+      "reason": "The 1990 tomb was sealed again. Commons photos tagged 'House of Caiaphas' show the traditional site on Mount Zion, not the Peace Forest tomb. The ossuary photo stays on the manuscript entry."
+    },
+    {
+      "id": "photo-candidates-rejected-2026-11-20",
+      "title": "Visual rejects, not hosted: Sepphoris ovedc 1 (tourist selfie); Sepphoris מבצר ומנזר ציבורי",
+      "reason": "Visual rejects, not hosted: Sepphoris ovedc 1 (tourist selfie); Sepphoris מבצר ומנזר ציבורי.jpg (heavy edit and watermark); Theatre Zippori132.jpg (modern plastic seating dominates); Tirzah 997009157806605171.jpg (figurine, not the tell); Ansicht von Khorsabad.jpg and Die Ruinenfelder von Assyrien.jpg (19th-century drawing / map); Matson 'House of Caiaphas' (wrong site). IAA Commons photos were previously held back and are now hosted with credit (see manuscripts skipped update)."
+    },
+    {
+      "id": "bib",
+      "title": "Berean Interlinear Bible (2016 New Testament Word and PDF files)",
+      "reason": "Public domain under https://berean.bible/terms.htm (Clarification 12-1-26), but InterlinearBible.com offers only a 2016 New Testament Word/PDF layout (bib.docx, bib.pdf), no data file and no Old Testament. The whole-Bible BSB Interlinear (bsbint) is built from the current official BSB translation tables instead."
+    },
+    {
+      "id": "keil-delitzsch",
+      "title": "Biblical Commentary on the Old Testament",
+      "reason": "Duplicate of CrossWire kd; kd has slightly better verse coverage (22764 vs 22763 of 23145 OT verses), so the COL copy is not listed. COL slot freed."
+    },
+    {
+      "id": "book-morning-evening-gutenberg",
+      "title": "Morning and Evening (no Gutenberg file)",
+      "reason": "No Project Gutenberg edition was used. The hosted text is the CrossWire SME module, whose conf says DistributionLicense=Public Domain."
+    },
+    {
+      "id": "book-holy-war",
+      "title": "The Holy War",
+      "reason": "1 of 2 sections are tiny"
+    },
+    {
+      "id": "book-large-catechism",
+      "title": "Luther's Large Catechism",
+      "reason": "leftover Gutenberg text"
+    },
+    {
+      "id": "book-holiness",
+      "title": "Holiness",
+      "reason": "1 of 3 sections are tiny"
+    },
+    {
+      "id": "book-biblical-psychology",
+      "title": "Biblical Psychology",
+      "reason": "title repeated 3 times: contents"
+    },
+    {
+      "id": "book-graetz-6",
+      "title": "History of the Jews, Volume VI",
+      "reason": "leftover Gutenberg text; missing Memoir I; missing Chronological Table; missing Index A; missing Notes"
+    },
+    {
+      "id": "josephus",
+      "title": "The Works of Flavius Josephus",
+      "reason": "josephus failed import guards: title repeated 13 times: contents; title repeated 23 times: footnotes"
+    },
+    {
+      "id": "strong-systematic",
+      "title": "Systematic Theology",
+      "reason": "strong-systematic failed import guards: 6 of 24 sections are tiny"
+    },
+    {
+      "id": "muller",
+      "title": "A Narrative of Some of the Lord's Dealings with George Müller",
+      "reason": "muller failed import guards: 1 of 2 sections are tiny"
+    },
+    {
+      "id": "watts-hymns",
+      "title": "Hymns and Spiritual Songs",
+      "reason": "watts-hymns failed import guards: leftover Gutenberg text"
     }
   ]
 }
